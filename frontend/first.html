@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoSmart Carbon Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>EcoSmart</h2>
+
+<ul>
+<li><a onclick="showPage('home')">Home</a></li>
+<li><a onclick="showPage('about')">About</a></li>
+<li><a onclick="showPage('calculator')">Calculator</a></li>
+<li><a onclick="showPage('awareness')">Awareness</a></li>
+</ul>
+
+</nav>
+
+
+<!-- HOME -->
+
+<div id="home" class="page active">
+
+<div class="home-content">
+
+<h1>Smart Carbon Footprint Calculator</h1>
+
+<p>Measure. Analyze. Reduce. Protect Our Planet.</p>
+
+<!-- <button class="btn" onclick="showPage('calculator'); calculate()">
+Start Calculating
+</button> -->
+
+<button class="btn" onclick="calculate()">Calculate</button>
+</div>
+</div>
+
+
+
+<!-- ABOUT -->
+
+<div id="about" class="page">
+
+<h1>About This Project</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌍 Environmental Vision</h3>
+<p>This project helps measure and analyze individual carbon emissions to promote sustainable living.</p>
+</div>
+
+<div class="card">
+<h3>📈 Global CO₂ Emission Trend</h3>
+<canvas id="aboutChart"></canvas>
+</div>
+
+<div class="card">
+<h3>🚀 Sustainable Future</h3>
+<p>Encourages data-driven decisions to reduce carbon footprint and build a greener future.</p>
+</div>
+
+</div>
+</div>
+
+
+
+<!-- CALCULATOR -->
+
+<div id="calculator" class="page">
+
+<h1>Carbon Calculator</h1>
+<br>
+
+<div class="calc-box">
+
+<div class="calc-wrapper">
+
+<div class="calc-form">
+
+<label>Country</label>
+<select id="country"><option>Loading...</option></select>
+
+<label>State</label>
+<select id="state"><option>Select State</option></select>
+
+<label>City</label>
+<select id="city"><option>Select City</option></select>
+
+<label>Transport (km/month)</label>
+<input type="number" id="transport">
+
+<label>Electricity (units/month)</label>
+<input type="number" id="electricity">
+
+<label>Food Type</label>
+
+<select id="food">
+<option value="100">Vegetarian</option>
+<option value="200">Mixed</option>
+<option value="300">Non-Vegetarian</option>
+</select>
+
+<button class="btn" onclick="calculate()">Calculate</button>
+
+</div>
+
+
+<div class="calc-result">
+
+<div class="result" id="resultBox">
+
+<h3>Total Carbon Footprint:</h3>
+
+<p id="resultText"></p>
+
+<canvas id="chart"></canvas>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<!-- AWARENESS -->
+
+<div id="awareness" class="page">
+
+<h1>Climate Awareness Dashboard</h1>
+
+<div class="stats">
+
+<div class="stat">
+<h2>Global CO₂ Rise</h2>
+<p>+2.5 ppm yearly</p>
+</div>
+
+<div class="stat">
+<h2>Deforestation</h2>
+<p>10M hectares/year</p>
+</div>
+
+<div class="stat">
+<h2>Renewable Energy</h2>
+<p>29% global production</p>
+</div>
+
+</div>
+
+
+<div class="awareness-flex">
+
+<div class="media-side">
+
+<video controls>
+<source src="https://www.w3schools.com/html/mov_bbb.mp4">
+</video>
+
+<audio controls>
+<source src="https://www.w3schools.com/html/horse.mp3">
+</audio>
+
+</div>
+
+<div class="overall-side">
+
+<h3>Overall Carbon Distribution</h3>
+
+<canvas id="overallChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
